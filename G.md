@@ -1,1 +1,1 @@
-https://www.google.com/adsense
+* https://www.google.com/adsense
